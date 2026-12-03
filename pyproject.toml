@@ -12,10 +12,10 @@ license = "AGPL-3.0-or-later"
 readme = {file = "README.md", content-type = "text/markdown"}
 
 [tool.poetry.dependencies]
-python = ">3.11"
+python = ">=3.11"
 numpy = ">=2.4.6"
 matplotlib = ">=3.11.2"
-oresme = ">0.2.0"
+oresme = ">=0.2.0"
 oresmej = ">=0.2.1"
 
 [tool.poetry.group.build.dependencies]
