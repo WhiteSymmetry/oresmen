@@ -20,7 +20,7 @@ oresmej = ">=0.2.1"
 
 [tool.poetry.group.build.dependencies]
 setuptools = ">=84.2.1"
-cython = ">3.2.5"
+cython = ">=3.3.2"
 
 [build-system]
 requires = ["setuptools>=84.0.0"]
