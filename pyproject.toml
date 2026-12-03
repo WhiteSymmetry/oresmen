@@ -19,7 +19,7 @@ oresme = ">0.2.0"
 oresmej = ">0.1.9"
 
 [tool.poetry.group.build.dependencies]
-setuptools = ">=84.0.0"
+setuptools = ">=84.2.1"
 cython = ">3.2.5"
 
 [build-system]
